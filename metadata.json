@@ -1,0 +1,6 @@
+{
+  "name": "SOLARIS-ARCH 2028 — Living Glass Habitats",
+  "description": "A futuristic 2028 parametric architecture and smart eco-villa studio experience featuring spatial daylight simulation, an interactive 3D architectural layer explorer, and a bespoke habitat configurator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
